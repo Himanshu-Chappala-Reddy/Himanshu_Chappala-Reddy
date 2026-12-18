@@ -1,48 +1,96 @@
-# Hi, I'm Himanshu Reddy Chappala 👋
+# Hi, I'm Himanshu 👋
 
-**Aspiring Cybersecurity + AI researcher**  
-Currently building a strong foundation in Machine Learning applied to security, with a focus on practical systems and understanding real-world limitations.
+### Cybersecurity | Artificial Intelligence | Machine Learning
 
-I'm preparing for undergraduate studies in **Computer Science / Cybersecurity** at universities in **Hong Kong and Singapore**.
+I'm an aspiring cybersecurity and AI enthusiast interested in building intelligent systems that help identify, analyze, and defend against digital threats.
 
----
-
-### 🔒 Featured Projects
-
-| Project | Description | Tech Stack |
-|---------|-------------|----------|
-| [**NSL-KDD Intrusion Detection**](https://github.com/HimanshuReddyChappala/nsl-kdd-intrusion-detection) | Binary network intrusion detection with proper evaluation, class imbalance handling, and SHAP explainability | Python, Scikit-learn, XGBoost, SHAP |
-| [**Phishing URL Detector**](https://github.com/HimanshuReddyChappala/phishing-url-detector) | Lexical feature-based phishing classifier + live Streamlit web app | Python, Scikit-learn, XGBoost, Streamlit |
-| [**Network Anomaly Detection**](https://github.com/HimanshuReddyChappala/network-anomaly-detection) | Unsupervised anomaly detection using Isolation Forest & Autoencoder (trained only on normal traffic) | Python, Scikit-learn, TensorFlow |
-| [**LLM Prompt Injection Lab**](https://github.com/HimanshuReddyChappala/llm-prompt-injection-lab) | Systematic evaluation of prompt injection attacks on local LLMs + mapping to OWASP LLM Top 10 | Python, Ollama, Prompt Engineering |
+I enjoy working with Python, machine learning, data analysis, and security-focused applications. I've developed four hands-on projects exploring different areas of cybersecurity and AI.
 
 ---
 
-### 🧠 What I'm Focusing On
-- Applying classical and deep learning methods to cybersecurity problems
-- Understanding the gap between research benchmarks and real-world deployment
-- Building systems that are not only accurate but also **explainable** and usable
-- Exploring the security risks of modern AI systems (especially LLMs)
+## 🚀 Featured Projects
+
+### 1. Network Anomaly Detection
+**Technologies:** Python, Scikit-learn, Isolation Forest, Streamlit, Plotly
+
+- Built a machine learning system to identify anomalous network traffic.
+- Implemented preprocessing, model training, prediction, and evaluation.
+- Developed an interactive Streamlit dashboard.
+- Evaluated the model using precision, recall, F1-score, and accuracy.
+
+[View Repository](https://github.com/Himanshu-Chappala-Reddy/network-anomaly-detection)
+
+### 2. LLM Prompt Injection Lab
+**Technologies:** Python, Regex, Streamlit, Plotly, Pytest
+
+- Developed a rule-based detector for five prompt-injection attack categories.
+- Implemented risk scoring and simulated allow/block decisions.
+- Created an interactive dashboard for analyzing potentially malicious prompts.
+- Wrote automated tests for core functionality.
+
+[View Repository](https://github.com/Himanshu-Chappala-Reddy/llm-prompt-injection-lab)
+
+### 3. Phishing URL Detector
+**Technologies:** Python, Pandas, Scikit-learn, Random Forest, Streamlit
+
+- Built a phishing URL classification system using the PhiUSIIL dataset.
+- Engineered 18 URL-based features.
+- Trained a Random Forest classifier.
+- Developed a dashboard for interactive URL analysis.
+
+The reported test-split results require independent validation before being interpreted as evidence of real-world performance.
+
+[View Repository](https://github.com/Himanshu-Chappala-Reddy/phishing-url-detector)
+
+### 4. NSL-KDD Intrusion Detection
+**Technologies:** Python, Scikit-learn, Random Forest, Decision Tree, Streamlit
+
+- Built a network intrusion detection pipeline using the NSL-KDD dataset.
+- Classified traffic into Normal, DoS, Probe, R2L, and U2R categories.
+- Compared Decision Tree and Random Forest classifiers.
+- Developed a dashboard for model performance and traffic prediction analysis.
+
+[View Repository](https://github.com/Himanshu-Chappala-Reddy/nsl-kdd-intrusion-detection)
 
 ---
 
-### 🛠️ Skills
-**Languages:** Python  
-**ML / Data:** Scikit-learn, XGBoost, TensorFlow, SHAP, Pandas, NumPy  
-**Security Interests:** Network Intrusion Detection, Phishing Detection, Anomaly Detection, LLM Security  
-**Tools:** Git, Jupyter, Streamlit, Ollama
+## 🛠️ Technical Skills
+
+**Programming:** Python
+
+**Machine Learning:** Scikit-learn, Random Forest, Decision Trees, Isolation Forest
+
+**Data Analysis:** Pandas, NumPy
+
+**Visualization:** Matplotlib, Seaborn, Plotly
+
+**Applications:** Streamlit
+
+**Testing:** Pytest
+
+**Tools:** Git, GitHub, VS Code
 
 ---
 
-### 📈 Current Goal
-Building a focused portfolio that demonstrates both **technical ability** and **genuine curiosity** to go deeper into AI Security.
+## 🎯 Interests
 
-Open to feedback, discussions, and learning opportunities.
+- Artificial Intelligence and Machine Learning
+- Cybersecurity and Threat Detection
+- Network Security
+- Large Language Model Security
+- Applied AI Research
 
 ---
 
-### 🔗 Connect
-- Email: lucky.himansh@gmail.com
+## 📌 Current Focus
 
-Thanks for visiting!
+Continuously improving my programming, machine learning, and cybersecurity skills through practical projects and independent learning.
+
+---
+
+## 🔗 Connect
+
+- **GitHub:** https://github.com/Himanshu-Chappala-Reddy
+
+Thanks for visiting my profile!
 
